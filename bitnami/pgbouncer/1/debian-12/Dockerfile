@@ -43,9 +43,9 @@ RUN --mount=type=secret,id=downloads_url,env=SECRET_DOWNLOADS_URL \
     mkdir -p /tmp/bitnami/pkg/cache/ ; cd /tmp/bitnami/pkg/cache/ || exit 1 ; \
     COMPONENTS=( \
       "nss-wrapper-1.1.16-0-linux-${OS_ARCH}-debian-12" \
-      "wait-for-port-1.0.11-5-linux-${OS_ARCH}-debian-12" \
-      "postgresql-client-14.24.0-0-linux-${OS_ARCH}-debian-12" \
-      "ini-file-1.4.10-7-linux-${OS_ARCH}-debian-12" \
+      "wait-for-port-1.0.11-6-linux-${OS_ARCH}-debian-12" \
+      "postgresql-client-14.25.0-0-linux-${OS_ARCH}-debian-12" \
+      "ini-file-1.4.10-8-linux-${OS_ARCH}-debian-12" \
       "pgbouncer-1.26.2-0-linux-${OS_ARCH}-debian-12" \
       "python-3.14.7-5-linux-${OS_ARCH}-debian-12" \
       "aws-cli-2.36.30-0-linux-${OS_ARCH}-debian-12" \
