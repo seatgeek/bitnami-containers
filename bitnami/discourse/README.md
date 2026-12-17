@@ -70,7 +70,7 @@ You can mount your configuration files to the `/opt/bitnami/discourse/mounted-co
 - `database.yml`
 - `site_settings.yml`
 
-The set of default standard configuration files may be found [here](https://github.com/discourse/discourse/tree/master/config). You may refer to the the Discourse [webpage](https://www.discourse.org/) for further details and specific configuration guides.
+The set of default standard configuration files may be found in the [Discourse default configuration files](https://github.com/discourse/discourse/tree/master/config). You may refer to the the Discourse [webpage](https://www.discourse.org/) for further details and specific configuration guides.
 
 ### Environment variables
 

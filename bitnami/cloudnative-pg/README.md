@@ -54,7 +54,6 @@ docker run --rm --name cloudnative-pg bitnami/cloudnative-pg:latest --  --help
 
 Check the [official CloudNativePG documentation](https://cloudnative-pg.io/docs/) for more information.
 
-
 ### FIPS configuration in Bitnami Secure Images
 
 The Bitnami CloudNativePG Docker image from the [Bitnami Secure Images](https://go-vmware.broadcom.com/contact-us) catalog includes extra features and settings to configure the container with FIPS capabilities. You can configure the next environment variables:
